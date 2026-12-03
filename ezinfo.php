@@ -11,6 +11,7 @@ class nxc_world_mapInfo {
 		return array(
 			'Name'      => 'NXC World Map',
 			'Version'   => '1.0',
+			'Official status'   => 'Approved',
 			'Author'    => 'SD / NXC International SA',
 			'Copyright' => 'Copyright &copy; 2010 <a href="http://nxc.no" target="blank">NXC Consulting</a>'
 		);
